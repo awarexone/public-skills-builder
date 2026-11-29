@@ -16,7 +16,7 @@ Feed it 500+ public bug bounty reports. Get back 18 ready-to-use Claude Code ski
 
 [Quick Start](#quick-start) · [Output](#output) · [Sources](#sources) · [Usage](#usage)
 
-Built and maintained by **AwareXone** - [Website](https://awarexone.com) · [X](https://x.com/awarexone) · [GitHub](https://github.com/Awarexone)
+Built and maintained by **AwareXone** - [Website](https://awarexone.com) · [GitHub](https://github.com/Awarexone)
 
 </div>
 
